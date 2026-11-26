@@ -1,0 +1,13 @@
+"a": ["а"], # Cyrillic 'a'
+"c": ["с"], # Cyrillic 's'
+"e": ["е", "ɛ"], # Cyrillic 'e', Greek epsilon
+"i": ["і", "ί", "ɩ"], # Cyrillic 'i', Greek iota variants
+"o": ["о", "ο", "ɵ"], # Cyrillic 'o', Greek omicron
+"p": ["р"], # Cyrillic 'r'
+"y": ["у"], # Cyrillic 'u'
+"x": ["х"], # Cyrillic 'kh'
+"k": ["κ"], # Greek kappa
+"b": ["Ь", "в"], # Cyrillic soft sign, 'v'
+"h": ["һ", "н"], # Cyrillic 'h', 'n'
+"m": ["м"], # Cyrillic 'm'
+"n": ["п"], # Cyrillic 'p'

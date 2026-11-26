@@ -24,16 +24,16 @@ A Python tool that generates and optionally checks **homoglyph variants** of a g
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/yourusername/homoglyph-detector.git
-cd homoglyph-detector
-chmod +x detect_homoglyphs.py
+git clone https://github.com/cmdaltr/toolbox.git
+cd toolbox/glyph
+chmod +x glyph.py
 ```
 <br>
 
 ## 🧪 Usage
 
 ```bash
-python detect_homoglyphs.py example.com [--check-active]
+python glyph.py example.com [--check-active]
 ```
 <br>
 
